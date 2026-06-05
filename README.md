@@ -1,1 +1,1 @@
-yet Another Tmux Sessionizer
+thank you so much tmux session manager 
